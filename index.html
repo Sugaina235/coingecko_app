@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crypto Market Tracker</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>CRYPTO MARKET TRACKER</h1>
+      <p class="subtitle">Top 10 Coins by Market Cap (USD)</p>
+    </header>
+
+    <section class="controls" aria-label="Search and sort controls">
+      <div class="search-group">
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Search by name,symbol or id..."
+          aria-label="Search Coins"
+        />
+        <button type="button" id="searchBtn">Search</button>
+        <button type="button" id="resetBtn" class="secondary">Reset</button>
+      </div>
+
+      <div class="sort-group">
+        <button type="button" id="sortMarketCapBtn">Sort by Market Cap</button>
+        <button type="button" id="sortChangeBtn">Sort by % Change</button>
+      </div>
+    </section>
+
+    <p id="statusMessage" class="status" role="status">Loading Market Data...</p>
+
+    <div class="table-wrapper">
+      <table id="coinsTable">
+        <thead>
+          <tr>
+            <th>Image</th>
+            <th>Name</th>
+            <th>ID</th>
+            <th>Symbol</th>
+            <th>Current Price (USD)</th>
+            <th>Total Volume</th>
+            <th>Market Cap</th>
+            <th>24h % Change</th>
+          </tr>
+        </thead>
+        <tbody id="coinsTableBody"></tbody>
+      </table>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
